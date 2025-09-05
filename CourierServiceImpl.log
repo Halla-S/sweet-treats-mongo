@@ -1,0 +1,6 @@
+Oct 09, 2022 11:41:45 AM com.example.sweet.service.CourierServiceImpl eligible
+INFO: GET request to /eligibleCouriers is successful!
+Oct 09, 2022 11:42:26 AM com.example.sweet.service.CourierServiceImpl couriers
+INFO: GET request to /couriers to get all couriers!
+Oct 09, 2022 11:42:27 AM com.example.sweet.service.CourierServiceImpl couriers
+INFO: GET request to /couriers to get all couriers!
